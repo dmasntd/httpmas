@@ -103,23 +103,10 @@
 
 ----
 
-## Nâng cấp và cập nhật tình trạng
-- Xem tại docs: https://github.com/dmasntd/httpmas/blob/main/Docscument.md
-- Hiện tại bản cập nhật mới nhất chưa có proxy chúng tôi sẽ cập nhật sớm trong tương lai và 1 số xử lý đi cùng
-- Hiện tại tôi đang phát triển và hỗ trợ lên h2 và h3 nhưng phải nói rằng để làm được điều này rất khó lên chúng tôi mượn thư viện h2 và h3 của chuyên gia khác và tôi sẽ thay đổi lại cách dùng để các bạn thấy dễ dùng hơn, đây là dự định mới của tôi nó chưa được trình làng nhưng tôi sẽ làm nhanh và sớm nhất có thể
-
-
-----
-
 # New
-- Hiện tại bộ lõi đang được update lại tăng hiệu năng xử lý, loại bỏ các hành vi gây phình lớn khi xử lý nhiều.
-- Fix lại cơ chế zero-copy tăng mạnh hiệu năng hơn so với bản cũ.
-- Tích hợp h2 và thêm lõi hỗ trợ xử lý cho h2
-- Tích hợp xử lý cho bất đồng bộ (Async)
-- Fix lại hiệu năng và tăng độ ổn định chống gây lỗi chiếm đầy ram
-- Hiện tại đang sửa các lỗi xử lý và đã an toàn các bản 3.x.x sắp tới chỉ cập nhật lại lõi hiệu năng còn chưa tích hợp gì cả ngoại trừ có proxy trong đó.
-
-
+- OK! Hello mấy con vợ lâu lắm anh không update gì nhưng thực tế anh đang làm lõi tạo xử lý nhanh hơn chưa chốt được
+- Hiện tại anh cũng chưa kịp cập nhật phần còn thiếu và lại phát hiện ra còn thiếu nhiều cái chưa hỗ trợ
+- Đang gấp rút bổ xung lại
 ---- 
 
 # Liên hệ
